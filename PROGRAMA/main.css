@@ -1,0 +1,20 @@
+body {
+    background-color: rgb(242, 216, 176);
+}
+
+/* cabeçalho */
+
+.super_mario {
+    position: absolute;
+    left: 280px;
+    top: 30px;
+}
+
+/* mapa da fase */
+
+.mapa_da_fase {
+    box-shadow: 40px 40px 10px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    left: 200px;
+    top: 140px;
+}
