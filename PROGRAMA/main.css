@@ -6,8 +6,25 @@ body {
 
 .super_mario {
     position: absolute;
-    left: 280px;
+    left: 260px;
     top: 30px;
+}
+
+.titulo_parte_um {
+    color: white;
+    font-family: 'press start 2p', cursive;
+    position: absolute;
+    top: 80px;
+    left: 402px;
+}
+
+.titulo_parte_dois {
+    color: black;
+    font-family: 'press start 2p', cursive;
+    word-spacing: 55px;
+    position: absolute;
+    top: 80px;
+    left: 565px;
 }
 
 /* mapa da fase */
@@ -17,4 +34,108 @@ body {
     position: absolute;
     left: 200px;
     top: 140px;
+}
+
+/* itens do fundo */
+
+/* cogumelos */
+
+.cogu_um {
+    position: absolute;
+    left: 0px;
+    top: 500px;
+}
+
+.cogu_dois {
+    position: absolute;
+    left: 150px;
+    top: 300px;
+}
+
+.cogu_tres {
+    position: absolute;
+    left: 740px;
+    top: 30px;
+}
+
+.cogu_quatro {
+    position: absolute;
+    left: 1020px;
+    top: 0px;
+}
+
+.cogu_cinco {
+    position: absolute;
+    left: 1475px;
+    top: 30px;
+}
+
+.cogu_seis {
+    position: absolute;
+    left: 1475px;
+    top: 520px;
+}
+
+/* estrelas */
+
+.estre_um {
+    position: absolute;
+    left: 0px;
+    top: 400px;
+}
+
+.estre_dois {
+    position: absolute;
+    left: 930px;
+    top: 30px;
+}
+
+.estre_tres {
+    position: absolute;
+    left: 1230px;
+    top: 0px;
+}
+
+.estre_quatro {
+    position: absolute;
+    left: 1475px;
+    top: 650px;
+}
+
+.estre_cinco {
+    position: absolute;
+    left: 1475px;
+    top: 280px;
+}
+
+.estre_seis {
+    position: absolute;
+    left: 200px;
+    top: 30px;
+}
+
+/* girassóis */
+
+.gira_um {
+    position: absolute;
+    left: 0px;
+    top: 610px;
+}
+
+.gira_dois {
+    position: absolute;
+    left: 150px;
+    top: 180px;
+}
+
+.gira_tres {
+    position: absolute;
+    left: 860px;
+    top: 0px;
+}
+
+.gira_quatro {
+    position: absolute;
+    left: 1475px;
+    top: 400px;
 }
